@@ -1,0 +1,14 @@
+.DS_Store
+.build/
+.build-cache/
+DerivedData/
+*.app/
+*.zip
+*.dSYM/
+*.log
+.env
+.env.*
+*.p12
+*.pem
+*.key
+*.mobileprovision
